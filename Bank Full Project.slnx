@@ -1,0 +1,61 @@
+<Solution>
+  <Configurations>
+    <Platform Name="x64" />
+    <Platform Name="x86" />
+  </Configurations>
+  <Folder Name="/Header Files/">
+    <File Path="Global.h" />
+  </Folder>
+  <Folder Name="/Header Files/Core Classes/">
+    <File Path="clsBankClient.h" />
+    <File Path="clsCurrency.h" />
+    <File Path="clsPerson.h" />
+    <File Path="clsScreen.h" />
+    <File Path="clsUser.h" />
+  </Folder>
+  <Folder Name="/Header Files/Librarys/">
+    <File Path="clsDate.h" />
+    <File Path="clsInputValidate.h" />
+    <File Path="clsString.h" />
+    <File Path="clsUtile.h" />
+  </Folder>
+  <Folder Name="/Header Files/Screens/">
+    <File Path="clsMainScreen.h" />
+  </Folder>
+  <Folder Name="/Header Files/Screens/Bank Client/">
+    <File Path="clsAddNewClientScreen.h" />
+    <File Path="clsClientsListScreen.h" />
+    <File Path="clsDeleteClientScreen.h" />
+    <File Path="clsFindClientScreen.h" />
+    <File Path="clsUpdateClientScreen.h" />
+  </Folder>
+  <Folder Name="/Header Files/Screens/Currency/">
+    <File Path="clsCurenciesListScreen.h" />
+    <File Path="clsCurrencyCalculatorScreen.h" />
+    <File Path="clsCurrencyMainScreen.h" />
+    <File Path="clsFindCurrencyScreen.h" />
+    <File Path="clsUpdateCurrencyRateScreen.h" />
+  </Folder>
+  <Folder Name="/Header Files/Screens/Login/">
+    <File Path="clsLogin.h" />
+    <File Path="clsLoginRegisterListScreen.h" />
+  </Folder>
+  <Folder Name="/Header Files/Screens/Transaction Menu/">
+    <File Path="clsDepositScreen.h" />
+    <File Path="clsTotalBalancesScreen.h" />
+    <File Path="clsTransactionScreen.h" />
+    <File Path="clsTransferLogScreen.h" />
+    <File Path="clsTransferScreen.h" />
+    <File Path="clsWithdrawScreen.h" />
+  </Folder>
+  <Folder Name="/Header Files/Screens/User/">
+    <File Path="clsAddNewUserScreen.h" />
+    <File Path="clsDeleteUserScreen.h" />
+    <File Path="clsFindUserScreen.h" />
+    <File Path="clsLoginRegisterListScreen.h" />
+    <File Path="clsManageUsersCreen.h" />
+    <File Path="clsUpdateUserScreen.h" />
+    <File Path="clsUsersListScreen.h" />
+  </Folder>
+  <Project Path="Bank Full Project.vcxproj" Id="1969fadc-a57d-4358-afc7-006a5357dda4" />
+</Solution>
